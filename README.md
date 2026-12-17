@@ -1,59 +1,68 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=243B55&height=200&section=header&text=MINAHIL%20FAROOQ&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Engineering%20Student&descSize=18&descAlignY=65" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=30343B&height=200&section=header&text=MINAHIL%20FAROOQ&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Engineering%20Student&descSize=18&descColor=65C6B5&descAlignY=65" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&size=20&duration=3000&pause=1000&color=243B55&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Learning+Java+and+OOP;Building+Projects+and+Improving+Skills" />
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&size=20&duration=3000&pause=1000&color=65C6B5&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Learning+Java+and+OOP;Building+Projects+and+Improving+Skills" />
 </p>
 
 ---
 
 ## About Me
 
-I'm **Minahil Farooq**, a Software Engineering student interested in programming, technology and software development.
+Hi, I'm **Minahil Farooq**, a Software Engineering student interested in programming, technology and software development.
 
-- Currently learning Java Programming.
-- Exploring Object-Oriented Programming (OOP).
-- Practicing problem-solving and programming logic.
-- Working on academic and personal projects.
-- Exploring UI/UX design.
+- 🎓 Software Engineering Student
+- 💻 Learning Java Programming
+- 📚 Exploring Object-Oriented Programming (OOP)
+- 🧠 Improving problem-solving skills
+- 🚀 Building programming projects
+- 🎨 Exploring UI/UX Design
 
 ## Technical Skills
 
 <p>
-<img src="https://img.shields.io/badge/Java-243B55?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/OOP-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/C%2B%2B-243B55?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Assembly-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/HTML%20%26%20CSS-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/Git%20%26%20GitHub-243B55?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-243B55?style=flat-square&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-30343B?style=for-the-badge&logo=openjdk&logoColor=65C6B5"/>
+  <img src="https://img.shields.io/badge/OOP-30343B?style=for-the-badge&logoColor=65C6B5"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-30343B?style=for-the-badge&logo=cplusplus&logoColor=65C6B5"/>
+  <img src="https://img.shields.io/badge/Assembly-30343B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HTML%20%26%20CSS-30343B?style=for-the-badge&logo=html5&logoColor=65C6B5"/>
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-30343B?style=for-the-badge&logo=github&logoColor=65C6B5"/>
+  <img src="https://img.shields.io/badge/Figma-30343B?style=for-the-badge&logo=figma&logoColor=65C6B5"/>
 </p>
 
 ## Projects & Practice
 
 - Student Record Management System — Java
-- Bank Account Management — OOP
+- Bank Account Management System — OOP
 - Course Management System
 - Assembly Language Programs
 - UI/UX Design Exploration
 
-## My Goals
+## Current Goals
 
 - Strengthen programming fundamentals.
-- Develop practical software projects.
-- Improve problem-solving skills.
-- Learn new technologies.
+- Improve coding and logical thinking.
+- Build practical software projects.
+- Explore new technologies.
 - Become a skilled Software Developer.
+
+## Connect With Me
+
+<p>
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/GitHub-30343B?style=for-the-badge&logo=github&logoColor=65C6B5"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  **MINAHIL FAROOQ**<br/>
-  Software Engineering Student
+  <b>MINAHIL FAROOQ</b><br/>
+  <i>Learning • Building • Growing</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=243B55&height=65&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=30343B&height=65&section=footer" width="100%"/>
 </p>
